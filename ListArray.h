@@ -38,6 +38,31 @@ class ListArray : public List<T>{
                         return arr[pos];
                 }
 
+		//metodos actividad4
+		int size() override {
+			return n;
+		}
+
+		bool empty() override{
+			if(n == 0){
+				std::cout<<"array vacio\n"<<std::endl;
+				return true;
+			}
+			else{
+				std::cout<<"contiene elemntos este array\n"<<std::endl;
+				return false;
+			}
+		}
+
+		T get(int pos) override{
+			if(pos < 0 || pos>=n){
+				throw std::invalid_argument("posicion no valida");
+			}
+			return arr[pos];
+		}
+
+		void insert(int pos,T e
+
                 friend std::ostream& operator<<(std::ostream &out,ListArray<T> &list){
                         for(int i=0; i <= list.n-1; i++){
                                 out<<list.arr[i]<<" ";
