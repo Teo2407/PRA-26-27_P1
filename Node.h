@@ -13,7 +13,7 @@ class Node {
 	       this->next = next;
        }
    friend std::ostream& operator<<(std::ostream &out, const Node<T> &node){    
-	out<<node.data;
+	out<<node.data<<std::endl;
 	return out;
 }
 };
