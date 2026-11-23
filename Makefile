@@ -2,8 +2,6 @@ bin/testListArray: testListArray.cpp ListArray.h List.h
 	mkdir -p bin
 	g++ -o bin/testListArray testListArray.cpp
 
-clean:
-		rm -r *.o *.gch *.pch bin
 bin/testListLinked: testListLinked.cpp ListedLinked.h ListLinked.h List.h
 	mkdir -p bin
 	g++ -o bin/testListLinked testListLinked.cpp
@@ -11,4 +9,6 @@ clean:
 	rm -r *.o *.gch * .pch bin
 bin/testNode: testNode.cpp Node.h
 	mkdir -p bin
-	g++ -o bin/testNode testNode.cpp		
+	g++ -o bin/testNode testNode.cpp
+Point2D.o: Point2D.cpp Point2D.h
+	g++ -c Point2D.cpp
