@@ -31,6 +31,6 @@ bool Point2D::operator!=(const Point2D &other) {
 }
 
 std::ostream& operator<<(std::ostream &out, const Point2D &p) {
-    out<<"("<<p.x<<" "<<p.y<<")"<<std::endl;
+    out<<"("<<p.x<<", "<<p.y<<")"<<std::endl;
     return out;
 }
