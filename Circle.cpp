@@ -21,15 +21,15 @@ double Circle::area() const{
 	double area=pi*pow(radius,2);
 	return area;
 }
-double Circle:: perimeter()const{
+double Circle::perimeter()const{
 	double perimetro=2*pi*radius;
 	return perimetro;
 }
-void Circle:: translate(double incX, double incY){
+void Circle::translate(double incX, double incY){
 	center.x += incX;
 	center.y += incY;
 }
-void Circle :: print(){
+void Circle::print(){
 	std::cout<<"[Circle: color = "<<get_color()<<"; "<<"center = "<<get_center()<<"; "<<"radius = "<<get_radius()<<"]";
 }
 std::ostream& operator<<(std::ostream &out,const Circle &c){
