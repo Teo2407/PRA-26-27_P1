@@ -6,7 +6,7 @@ bin/testListLinked: testListLinked.cpp ListedLinked.h ListLinked.h List.h
 	mkdir -p bin
 	g++ -o bin/testListLinked testListLinked.cpp
 clean:
-	rm -r *.o *.gch * .pch bin
+	rm -r *.o *.gch *.pch bin
 bin/testNode: testNode.cpp Node.h
 	mkdir -p bin
 	g++ -o bin/testNode testNode.cpp
@@ -22,3 +22,13 @@ bin/testCircle: testCircle.cpp Circle.o Shape.o Point2D.o
 	g++ -c testCircle.cpp
 	mkdir -p bin
 	g++ -o bin/testCircle testCircle.o Circle.o Shape.o Point2D.o
+Rectangle.o: Rectangle.h Point2D.h Shape.h Rectangle.cpp
+	g++ -c Rectangle.cpp
+bin/testRectangle: testRectangle.cpp Rectangle.o Shape.o Point2D.o
+	g++ -c testRectangle.cpp
+	mkdir -p bin
+	g++ -o bin/testRectangle testRectangle.o Rectangle.o Shape.o Point2D.o
+bin/testSquare: testSquare.cpp Square.o Rectangle.o Shape.o Point2D.o
+	g++ -c testSquare.cpp
+	mkdir -p bin
+	g++ -o bin/testSquare testSquare.o Square.o Rectangle.o Shape.o Point2D.o 
