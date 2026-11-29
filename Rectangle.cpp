@@ -76,6 +76,5 @@ void Rectangle::translate(double incX,double incY){
 	}
 }
 void Rectangle::print(){
-	std::cout<<"[Color: "<<color<<";"<<"Vertice 1: "<<vs[0]<<","<<"Vertice 2: "<<vs[1]<<","<<"Vertice 3: "<<vs[2]<<","<<"Vertice 4: " <<vs[3]<<"]"<<std::endl;
-}
-
+	std::cout<<*this;
+}	
